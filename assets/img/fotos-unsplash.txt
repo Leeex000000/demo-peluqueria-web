@@ -1,0 +1,21 @@
+corte-tijera 1791714888992-eabe6f976e53
+corte-rubio 1792679430411-5781a737d315
+corte-bob 1779350676620-fde279b1d023
+color-pincel 1707720531504-ce087725861a
+color-papel 1712213396688-c6f2d536671f
+color-ondas 1785456283212-338f5bc44d50
+color-ombre 1785456411888-c2e842552820
+trat-plancha 1780504542350-5078d4080081
+trat-lavado 1791714887492-d0fe7f9e9993
+novia-ondas 1549236177-77e8271c34b6
+novia-trenza 1606251706444-d069cd266189
+novia-mono 1672788709547-6d7f239972c3
+novia-clasico 1672788725446-c303ec2b318e
+salon-luz 1695527081848-1e46c06e6458
+# Antes y después (Pexels, cottonbro studio, licencia Pexels: uso comercial gratuito). Mismas modelos y misma sesión:
+ad-ondas-antes     fotograma del vídeo Pexels 7440093 (s. 50)
+ad-ondas-despues   foto Pexels 7440128
+ad-corte-antes     fotograma del vídeo Pexels 6501913 (s. 21)
+ad-corte-despues   fotograma del vídeo Pexels 6503142 (s. 28.8)
+ad-brushing-antes  fotograma del vídeo Pexels 6503406 (s. 1.4)
+ad-brushing-despues fotograma del vídeo Pexels 6503406 (s. 12.4)
